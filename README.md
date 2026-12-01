@@ -6,7 +6,7 @@ Works for any SRMIST subject, CLA or End Semester. Written answers only, no MCQs
 
 ## Download
 
-Open **[srm-exam-strategist.zip](srm-exam-strategist.zip)** in this repo and click the download button. Don't unzip it.
+**[Download srm-exam-strategist.zip](https://github.com/Sarthakgupta785/ENDSEM-CLAUDE-SKILL-/raw/main/srm-exam-strategist.zip)** (direct download, don't unzip it)
 
 Use this zip, not the green **Code > Download ZIP** button: that one downloads the whole repo and won't install as a skill.
 
@@ -24,12 +24,14 @@ The [srm-exam-strategist](srm-exam-strategist) folder holds the same files, for 
 
 ## Install (one time)
 
-1. Download the zip.
-2. Open [claude.ai](https://claude.ai) on a laptop and log in.
-3. Go to **Settings** and find **Skills** (it may be under Capabilities or Customize).
-4. Upload the zip and switch the skill on.
+Works on the Free plan too (usage limits apply). Use a laptop.
 
-Can't see Skills or the upload option? Turn on code execution / file creation in Settings. Some plans may not have it.
+1. **[Download the zip](https://github.com/Sarthakgupta785/ENDSEM-CLAUDE-SKILL-/raw/main/srm-exam-strategist.zip)**. Don't unzip it.
+2. Log in to [claude.ai](https://claude.ai). In **Settings > Capabilities**, turn on **Code execution and file creation** (it may be called **Create and edit files**).
+3. Open **[Customize > Skills](https://claude.ai/customize/skills)**. Click **+**, then **Create skill**, then **Upload a skill**, and choose the zip.
+4. Make sure the skill is switched on.
+
+On a Team or Enterprise account, an owner may need to enable skills first. Steps follow Anthropic's [help page](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 
 ## Collect these first
 
